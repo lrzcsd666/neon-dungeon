@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#090b18" />
+  <title>霓虹地牢</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div><div class="eyebrow">NEON DUNGEON</div><h1>霓虹地牢</h1></div>
+      <button id="soundBtn" class="icon-btn" aria-label="音效开关">♫</button>
+    </header>
+    <main>
+      <section class="hud">
+        <div class="stat"><span>生命</span><strong id="hp">❤️ 100</strong></div>
+        <div class="stat"><span>等级</span><strong id="level">Lv.1</strong></div>
+        <div class="stat"><span>金币</span><strong id="gold">🪙 0</strong></div>
+      </section>
+      <section class="scene-wrap">
+        <div id="scene" aria-label="3D 地牢场景"></div>
+        <div class="scene-label"><span class="live-dot"></span><span id="roomName">入口大厅</span><span id="depth">深度 01</span></div>
+      </section>
+      <section class="mission">
+        <div><span class="eyebrow">当前目标</span><strong id="objective">探索地牢，寻找出口</strong></div>
+        <div class="xp"><div id="xpBar"></div></div>
+      </section>
+      <section class="actions">
+        <button id="exploreBtn" class="primary">探索下一层 <span>➜</span></button>
+        <div class="action-row">
+          <button id="attackBtn" class="secondary">⚔️ 攻击</button>
+          <button id="potionBtn" class="secondary">🧪 药水 <small id="potions">3</small></button>
+          <button id="guardBtn" class="secondary">🛡️ 防御</button>
+        </div>
+      </section>
+      <section class="bottom-grid">
+        <article class="panel">
+          <div class="panel-head"><h2>冒险记录</h2><span class="tag">LIVE</span></div>
+          <div id="log" class="log">欢迎来到霓虹地牢。前方传来低沉的咆哮……</div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><h2>勇者排行</h2><button id="refreshBtn" class="text-btn">刷新</button></div>
+          <ol id="leaderboard" class="leaderboard"><li>正在连接排行榜…</li></ol>
+        </article>
+      </section>
+    </main>
+    <footer><span>NEON DUNGEON · ONLINE</span><span id="network">正在连接服务器…</span></footer>
+    <div id="toast" class="toast" role="status"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
